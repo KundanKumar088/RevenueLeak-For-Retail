@@ -396,7 +396,7 @@ The report covers:
 
 B.Tech — Computer Science & Engineering(Data Science)
 
-Interested in Python Backend Development, Data Analytics and AI/ML.
+Interested in Python Backend Development, Data Scientist, Data Analytics , GenAI and AI/ML.
 
 ---
 
