@@ -392,7 +392,7 @@ The report covers:
 
 ## Author
 
-**Kundan Kumar**
+**Aditya Kumar**
 
 B.Tech — Computer Science & Engineering
 
@@ -400,5 +400,6 @@ Interested in Python Backend Development, Data Analytics and AI/ML.
 
 ---
 
-*RevenueLeak — Turning retail transaction data into actionable business insights.*#   R e v e n u e L e a k - F o r - R e t a i l  
+*RevenueLeak — Turning retail t
+ 
  
